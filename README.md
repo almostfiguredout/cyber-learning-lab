@@ -1,6 +1,3 @@
-# cyber-learning-lab
-Connecting fragmented cybersecurity knowledge through mental models, investigations and practical experiments.
-
 # Cyber Learning Lab
 
 *Recognising a concept is not the same as knowing when to use it.*
